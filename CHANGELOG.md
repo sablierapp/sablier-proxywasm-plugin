@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.1.1](https://github.com/sablierapp/sablier-proxywasm-plugin/compare/v1.1.0...v1.1.1) (2026-12-24)
+
+
+### Documentation
+
+* add attestation ([69ad376](https://github.com/sablierapp/sablier-proxywasm-plugin/commit/69ad3762d6e981c8594940199d1930ce38a830dc))
+* remove the retired Go Report Card badge ([#50](https://github.com/sablierapp/sablier-proxywasm-plugin/issues/50)) ([99b692c](https://github.com/sablierapp/sablier-proxywasm-plugin/commit/99b692cafb27a8a92efdf12f0416d820ee084a91))
+
 ## [1.1.0](https://github.com/sablierapp/sablier-proxywasm-plugin/compare/v1.0.5...v1.1.0) (2025-11-11)
 
 
