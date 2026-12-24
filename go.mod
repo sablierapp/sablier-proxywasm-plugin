@@ -1,6 +1,6 @@
 module github.com/sablierapp/sablier-proxywasm-plugin
 
-go 1.25.4
+go 1.27.5
 
 require (
 	github.com/proxy-wasm/proxy-wasm-go-sdk v0.0.0-20250212164326-ab4161dcf924
